@@ -1,0 +1,601 @@
+Flight_ID,Airline,Source,Destination,Distance_km,Duration_hr,Delay_min,Passengers,Month
+FL1000,Qatar Airways,Singapore,Mumbai,1055,2.35,3.0,164.0,Dec
+FL1001,Lufthansa,Singapore,Doha,797,1.63,16.0,137.0,Mar
+FL1002,Qatar Airways,Doha,Sydney,7894,10.93,76.0,213.0,Dec
+FL1003,Qatar Airways,London,Singapore,454,1.27,30.0,212.0,Oct
+FL1004,Singapore Airlines,Singapore,New York,4147,5.48,15.0,,Feb
+FL1005,Singapore Airlines,Hong Kong,Doha,773,1.49,43.0,206.0,Jan
+FL1006,Lufthansa,Mumbai,Frankfurt,3820,4.93,78.0,146.0,Dec
+FL1007,Lufthansa,Dubai,Sydney,2072,2.55,34.0,226.0,Jul
+FL1008,Air India,London,Hong Kong,216,1.38,56.0,180.0,Nov
+FL1009,Emirates,Singapore,Frankfurt,1100,2.49,30.0,189.0,Nov
+FL1010,Qatar Airways,London,Doha,948,1.39,70.0,171.0,Jul
+FL1011,Emirates,Dubai,Doha,1780,3.14,6.0,164.0,Aug
+FL1012,British Airways,Delhi,London,1163,1.24,10.0,193.0,Nov
+FL1013,Lufthansa,Mumbai,Dubai,747,0.52,33.0,239.0,Jun
+FL1014,Emirates,Doha,Frankfurt,4158,4.85,76.0,137.0,Nov
+FL1015,Cathay Pacific,Hong Kong,London,1386,2.18,3.0,205.0,Oct
+FL1016,Singapore Airlines,Dubai,Tokyo,2107,2.43,44.0,175.0,Dec
+FL1017,British Airways,Mumbai,Frankfurt,1794,3.06,48.0,183.0,Dec
+FL1018,Singapore Airlines,Hong Kong,Frankfurt,1259,1.46,44.0,216.0,Aug
+FL1019,British Airways,Hong Kong,Tokyo,2113,2.89,14.0,121.0,Sep
+FL1020,Emirates,Doha,London,1907,2.08,54.0,208.0,Dec
+FL1021,Singapore Airlines,Frankfurt,Dubai,984,1.86,31.0,204.0,Jan
+FL1022,Singapore Airlines,Hong Kong,London,807,2.04,21.0,175.0,Dec
+FL1023,Singapore Airlines,Frankfurt,Mumbai,8121,8.89,33.0,181.0,May
+FL1024,Emirates,Delhi,Sydney,1142,1.9,45.0,232.0,Jun
+FL1025,Qatar Airways,London,Hong Kong,8174,10.76,18.0,221.0,Jul
+FL1026,Qatar Airways,Mumbai,Doha,1763,2.87,13.0,159.0,Mar
+FL1027,Qatar Airways,Doha,New York,402,1.02,112.0,123.0,Oct
+FL1028,Cathay Pacific,Delhi,Tokyo,570,0.04,58.0,164.0,Dec
+FL1029,Lufthansa,Doha,Dubai,977,2.76,74.0,204.0,Dec
+FL1030,British Airways,Dubai,London,1318,1.79,9.0,162.0,Sep
+FL1031,British Airways,Delhi,Hong Kong,7690,9.34,27.0,197.0,May
+FL1032,Lufthansa,London,Sydney,1253,1.55,37.0,203.0,Oct
+FL1033,British Airways,Singapore,Frankfurt,1422,1.87,169.0,195.0,Jan
+FL1034,Singapore Airlines,Singapore,Tokyo,2068,3.49,44.0,210.0,Jan
+FL1035,Qatar Airways,Dubai,Mumbai,2100,3.61,6.0,153.0,Feb
+FL1036,Air India,Mumbai,Sydney,768,2.35,24.0,218.0,Jul
+FL1037,Air India,Singapore,New York,2072,3.29,5.0,206.0,Sep
+FL1038,Singapore Airlines,Dubai,London,3926,4.79,61.0,186.0,Dec
+FL1039,Qatar Airways,Singapore,Frankfurt,4261,5.53,47.0,170.0,Dec
+FL1040,Turkish Airlines,Dubai,Doha,1382,2.77,51.0,166.0,Nov
+FL1041,Emirates,Singapore,Frankfurt,4362,5.87,23.0,182.0,Aug
+FL1042,Air India,Mumbai,Hong Kong,183,0.76,62.0,187.0,Jan
+FL1043,Turkish Airlines,Delhi,Tokyo,967,2.75,79.0,153.0,Mar
+FL1044,Air India,Dubai,New York,2064,2.43,40.0,225.0,Dec
+FL1045,Emirates,Hong Kong,London,1013,2.28,38.0,181.0,Sep
+FL1046,Emirates,London,Mumbai,4287,5.12,14.0,161.0,May
+FL1047,Emirates,Doha,Tokyo,2206,2.01,56.0,190.0,Dec
+FL1048,Emirates,Singapore,Sydney,3735,5.99,67.0,165.0,Jan
+FL1049,Qatar Airways,Mumbai,Doha,12055,14.85,78.0,152.0,Jul
+FL1050,Cathay Pacific,Delhi,Mumbai,12001,14.65,1.0,198.0,Jan
+FL1051,Turkish Airlines,Singapore,Tokyo,1212,2.85,13.0,170.0,Feb
+FL1052,Singapore Airlines,Dubai,New York,8412,11.45,10.0,209.0,Jul
+FL1053,British Airways,Singapore,New York,4046,5.74,22.0,187.0,Nov
+FL1054,Air India,Mumbai,Tokyo,2173,2.99,28.0,123.0,Apr
+FL1055,Qatar Airways,Delhi,Hong Kong,3695,5.57,35.0,138.0,Sep
+FL1056,Singapore Airlines,Hong Kong,Dubai,4112,4.79,59.0,172.0,Feb
+FL1057,Lufthansa,Dubai,Sydney,3743,4.12,22.0,165.0,Dec
+FL1058,Emirates,Mumbai,London,1979,2.85,40.0,216.0,Nov
+FL1059,Turkish Airlines,Singapore,London,1122,2.27,1.0,162.0,Jun
+FL1060,Emirates,Doha,Frankfurt,1949,2.87,54.0,194.0,Dec
+FL1061,Air India,Mumbai,Dubai,1837,2.12,12.0,178.0,Jul
+FL1062,Air India,Frankfurt,Doha,8337,10.84,19.0,224.0,Jun
+FL1063,Lufthansa,Hong Kong,Singapore,1922,2.36,75.0,140.0,Aug
+FL1064,Singapore Airlines,Frankfurt,Mumbai,7958,8.5,272.0,184.0,Aug
+FL1065,British Airways,Frankfurt,Doha,3650,6.36,2.0,194.0,Apr
+FL1066,Qatar Airways,Delhi,Tokyo,1051,1.19,45.0,130.0,Apr
+FL1067,Qatar Airways,Dubai,London,1413,1.0,36.0,186.0,Apr
+FL1068,Emirates,Singapore,Doha,3855,6.5,50.0,149.0,Dec
+FL1069,Turkish Airlines,Frankfurt,Mumbai,4017,5.13,66.0,187.0,Sep
+FL1070,British Airways,Doha,Sydney,1108,2.42,68.0,190.0,Sep
+FL1071,British Airways,Hong Kong,Frankfurt,4050,5.75,73.0,225.0,Jan
+FL1072,Cathay Pacific,London,New York,2047,3.37,39.0,214.0,Jan
+FL1073,Singapore Airlines,London,Tokyo,12165,15.42,0.0,191.0,Feb
+FL1074,British Airways,Dubai,Hong Kong,1257,1.71,2.0,163.0,Feb
+FL1075,Air India,Dubai,Sydney,2143,3.96,27.0,159.0,Oct
+FL1076,Turkish Airlines,Doha,Hong Kong,2489,3.51,24.0,201.0,Aug
+FL1077,Air India,London,Hong Kong,3874,4.95,6.0,165.0,Apr
+FL1078,Emirates,Delhi,London,8507,10.82,3.0,175.0,Apr
+FL1079,British Airways,Mumbai,Doha,710,1.19,17.0,204.0,Nov
+FL1080,Qatar Airways,Dubai,Sydney,761,1.56,8.0,207.0,Feb
+FL1081,Lufthansa,London,Tokyo,2221,3.22,33.0,184.0,Jul
+FL1082,Qatar Airways,Hong Kong,Sydney,1451,1.86,63.0,168.0,Jan
+FL1083,British Airways,London,New York,1584,1.62,27.0,186.0,Jul
+FL1084,Turkish Airlines,Hong Kong,Sydney,1927,2.73,39.0,156.0,Jan
+FL1085,Singapore Airlines,Dubai,Singapore,1514,2.37,52.0,123.0,Dec
+FL1086,Emirates,Mumbai,Sydney,1142,2.11,5.0,214.0,May
+FL1087,Qatar Airways,London,New York,166,1.75,,155.0,Jul
+FL1088,Air India,Doha,Mumbai,874,2.28,5.0,194.0,Dec
+FL1089,Emirates,Mumbai,Singapore,11733,14.23,111.0,96.0,Feb
+FL1090,Lufthansa,London,Doha,242,0.85,45.0,196.0,Sep
+FL1091,Singapore Airlines,Doha,Frankfurt,415,0.6,56.0,152.0,Sep
+FL1092,Singapore Airlines,Mumbai,London,2076,1.52,6.0,,Oct
+FL1093,Air India,Dubai,Singapore,2046,3.17,41.0,183.0,Aug
+FL1094,Turkish Airlines,Singapore,London,753,1.47,29.0,186.0,Nov
+FL1095,Qatar Airways,Mumbai,New York,535,0.93,99.0,178.0,Jul
+FL1096,Air India,Mumbai,Sydney,647,1.95,32.0,173.0,Aug
+FL1097,British Airways,London,Mumbai,4167,6.22,74.0,210.0,Oct
+FL1098,Air India,Mumbai,Frankfurt,11749,15.89,9.0,169.0,Mar
+FL1099,Turkish Airlines,Mumbai,Frankfurt,4271,3.9,73.0,218.0,Dec
+FL1100,Emirates,Mumbai,Sydney,4251,4.96,12.0,166.0,Jun
+FL1101,Qatar Airways,Mumbai,London,7730,9.95,48.0,181.0,Jul
+FL1102,Air India,Singapore,London,2459,3.18,2.0,223.0,May
+FL1103,British Airways,Delhi,Sydney,2157,2.77,46.0,228.0,May
+FL1104,Turkish Airlines,Delhi,London,870,2.0,30.0,181.0,Aug
+FL1105,Singapore Airlines,Singapore,New York,1033,2.01,31.0,253.0,Feb
+FL1106,Qatar Airways,Delhi,London,12093,15.03,29.0,197.0,Apr
+FL1107,Turkish Airlines,Singapore,Hong Kong,2033,2.89,16.0,208.0,Sep
+FL1108,Lufthansa,Frankfurt,Mumbai,427,1.35,41.0,212.0,Nov
+FL1109,Emirates,Doha,Dubai,993,2.74,0.0,186.0,Aug
+FL1110,Cathay Pacific,Frankfurt,Sydney,4264,4.84,45.0,193.0,Mar
+FL1111,Cathay Pacific,Doha,London,907,1.0,32.0,161.0,May
+FL1112,Cathay Pacific,Mumbai,Doha,466,1.14,68.0,155.0,Apr
+FL1113,Singapore Airlines,Singapore,Frankfurt,950,1.26,19.0,184.0,Aug
+FL1114,Cathay Pacific,Hong Kong,Dubai,990,1.47,5.0,213.0,May
+FL1115,Air India,Doha,Tokyo,3962,4.92,5.0,185.0,Jan
+FL1116,Air India,Hong Kong,New York,7888,10.01,82.0,178.0,Oct
+FL1117,Emirates,Mumbai,Tokyo,1754,2.46,45.0,209.0,Feb
+FL1118,British Airways,Doha,Dubai,130,0.31,66.0,152.0,Mar
+FL1119,Air India,Delhi,Singapore,983,2.33,33.0,193.0,Feb
+FL1120,British Airways,Dubai,Mumbai,8327,11.2,34.0,132.0,Dec
+FL1121,Air India,Frankfurt,Mumbai,873,2.12,8.0,179.0,Feb
+FL1122,Singapore Airlines,London,Dubai,1157,2.12,18.0,178.0,Sep
+FL1123,Singapore Airlines,London,Dubai,2104,4.04,15.0,181.0,Jan
+FL1124,Cathay Pacific,Mumbai,Dubai,1183,2.22,24.0,171.0,Mar
+FL1125,Cathay Pacific,Delhi,Dubai,1693,3.01,70.0,196.0,Jul
+FL1126,Lufthansa,Hong Kong,Tokyo,1979,3.73,87.0,166.0,Dec
+FL1127,Emirates,Singapore,Sydney,1104,1.45,19.0,244.0,Feb
+FL1128,Lufthansa,Singapore,Doha,1964,2.35,,137.0,Jul
+FL1129,Singapore Airlines,Frankfurt,Mumbai,3903,6.04,29.0,136.0,Aug
+FL1130,Singapore Airlines,Dubai,Doha,1978,3.9,45.0,162.0,Jun
+FL1131,Qatar Airways,Dubai,New York,1874,2.94,39.0,187.0,Dec
+FL1132,Qatar Airways,Mumbai,Frankfurt,1978,2.39,12.0,154.0,Jul
+FL1133,Qatar Airways,Mumbai,Frankfurt,1074,1.71,52.0,142.0,Aug
+FL1134,Lufthansa,Doha,Frankfurt,2015,2.1,59.0,,Apr
+FL1135,Lufthansa,Doha,London,740,0.46,45.0,216.0,Jan
+FL1136,Cathay Pacific,Doha,Singapore,1939,3.01,6.0,,May
+FL1137,Turkish Airlines,Singapore,London,646,1.21,32.0,120.0,May
+FL1138,Singapore Airlines,Dubai,New York,1013,1.93,25.0,129.0,Jun
+FL1139,Emirates,Hong Kong,Tokyo,4122,4.72,4.0,237.0,Jun
+FL1140,Emirates,Delhi,Frankfurt,11979,14.58,46.0,164.0,Jan
+FL1141,Air India,Hong Kong,Doha,3784,5.35,23.0,228.0,Oct
+FL1142,Qatar Airways,Mumbai,New York,2160,2.8,9.0,164.0,Feb
+FL1143,Qatar Airways,Frankfurt,Tokyo,4119,5.77,8.0,221.0,Aug
+FL1144,Emirates,London,Doha,1267,2.94,60.0,212.0,Jan
+FL1145,Emirates,Delhi,Sydney,1033,1.3,63.0,226.0,Mar
+FL1146,Singapore Airlines,Hong Kong,New York,1722,1.54,60.0,253.0,Jul
+FL1147,Cathay Pacific,Mumbai,Frankfurt,2025,3.11,28.0,165.0,Mar
+FL1148,Air India,Singapore,Tokyo,802,0.78,27.0,221.0,Apr
+FL1149,British Airways,Mumbai,London,12018,15.43,1.0,195.0,Jan
+FL1150,Singapore Airlines,Mumbai,Singapore,12279,14.9,3.0,181.0,Nov
+FL1151,Air India,Frankfurt,Dubai,2265,3.42,22.0,194.0,Oct
+FL1152,Turkish Airlines,Hong Kong,London,856,2.04,8.0,217.0,Feb
+FL1153,British Airways,Mumbai,London,1910,2.4,,212.0,Jun
+FL1154,Air India,London,Sydney,1692,2.65,78.0,129.0,Feb
+FL1155,Emirates,London,Mumbai,3626,3.58,61.0,164.0,Jun
+FL1156,Singapore Airlines,London,Tokyo,279,0.4,3.0,174.0,Feb
+FL1157,Lufthansa,Doha,Mumbai,1337,2.6,10.0,133.0,Feb
+FL1158,Turkish Airlines,Mumbai,Dubai,1947,3.83,23.0,159.0,Sep
+FL1159,Emirates,Mumbai,Doha,3995,5.43,16.0,171.0,Jun
+FL1160,Turkish Airlines,Hong Kong,Singapore,2015,3.61,9.0,186.0,Jan
+FL1161,Lufthansa,Doha,Dubai,863,0.81,41.0,144.0,Jan
+FL1162,Qatar Airways,Doha,Frankfurt,8073,10.84,59.0,216.0,Jan
+FL1163,Air India,Mumbai,Sydney,4354,5.78,5.0,166.0,May
+FL1164,Air India,Dubai,New York,1017,2.02,24.0,201.0,Jan
+FL1165,Turkish Airlines,Frankfurt,London,1869,3.02,81.0,181.0,May
+FL1166,Emirates,Singapore,New York,1978,2.79,3.0,189.0,Apr
+FL1167,Qatar Airways,Doha,Dubai,509,0.96,32.0,133.0,Feb
+FL1168,Qatar Airways,Mumbai,New York,387,0.71,5.0,158.0,Dec
+FL1169,Lufthansa,Doha,Frankfurt,853,1.08,39.0,149.0,Feb
+FL1170,Emirates,Doha,Sydney,1241,1.77,87.0,202.0,Nov
+FL1171,Qatar Airways,Frankfurt,Mumbai,4021,4.56,19.0,179.0,May
+FL1172,Cathay Pacific,London,Mumbai,1911,2.22,13.0,231.0,Apr
+FL1173,Cathay Pacific,Mumbai,Hong Kong,8228,9.51,43.0,167.0,Oct
+FL1174,Emirates,Hong Kong,Mumbai,3513,4.57,40.0,171.0,Jul
+FL1175,Singapore Airlines,Dubai,Mumbai,4402,5.76,5.0,185.0,Aug
+FL1176,Air India,Doha,Mumbai,1047,1.72,4.0,215.0,May
+FL1177,Lufthansa,Hong Kong,Singapore,1121,2.61,30.0,164.0,Apr
+FL1178,British Airways,Delhi,Doha,1871,3.26,22.0,,Dec
+FL1179,Emirates,Mumbai,London,7881,9.0,49.0,121.0,Jun
+FL1180,Emirates,Doha,Mumbai,3935,5.13,49.0,169.0,Feb
+FL1181,Lufthansa,Frankfurt,Mumbai,12074,15.66,64.0,156.0,Dec
+FL1182,Air India,Mumbai,New York,662,1.63,21.0,135.0,Jun
+FL1183,Singapore Airlines,Singapore,London,2113,1.93,50.0,191.0,May
+FL1184,Emirates,Mumbai,Hong Kong,665,0.73,71.0,167.0,Oct
+FL1185,British Airways,Frankfurt,New York,1055,2.61,37.0,146.0,Jul
+FL1186,Singapore Airlines,Dubai,Mumbai,812,0.71,7.0,200.0,Jun
+FL1187,Qatar Airways,Hong Kong,Frankfurt,194,1.49,2.0,256.0,Aug
+FL1188,Air India,Mumbai,Frankfurt,3996,4.8,107.0,226.0,Mar
+FL1189,Air India,Singapore,Hong Kong,4017,6.11,25.0,174.0,Jul
+FL1190,Emirates,London,Tokyo,623,1.65,16.0,211.0,Jun
+FL1191,Lufthansa,Hong Kong,Dubai,12170,15.34,34.0,181.0,Nov
+FL1192,Air India,Frankfurt,Dubai,620,1.33,61.0,174.0,May
+FL1193,Singapore Airlines,Singapore,Hong Kong,8181,10.98,26.0,184.0,Dec
+FL1194,Emirates,Delhi,Tokyo,3979,5.06,15.0,155.0,Aug
+FL1195,Turkish Airlines,Hong Kong,Dubai,1903,3.17,84.0,174.0,Nov
+FL1196,Emirates,Doha,New York,2147,2.86,22.0,195.0,Oct
+FL1197,Cathay Pacific,Hong Kong,Doha,1832,3.02,30.0,147.0,Dec
+FL1198,Qatar Airways,Delhi,London,853,1.02,28.0,,Feb
+FL1199,Qatar Airways,Dubai,Doha,4434,6.28,42.0,166.0,May
+FL1200,Turkish Airlines,Hong Kong,Doha,3527,4.04,44.0,241.0,Aug
+FL1201,Air India,Dubai,Hong Kong,11997,15.49,53.0,169.0,Apr
+FL1202,British Airways,Frankfurt,Singapore,305,1.13,83.0,191.0,Feb
+FL1203,Air India,Frankfurt,Sydney,7963,11.78,31.0,157.0,Feb
+FL1204,Air India,Singapore,Sydney,1254,1.55,17.0,146.0,Aug
+FL1205,Singapore Airlines,Doha,Tokyo,2076,2.27,51.0,171.0,Jun
+FL1206,Emirates,Delhi,Frankfurt,1059,2.2,12.0,145.0,Jun
+FL1207,Cathay Pacific,Delhi,Frankfurt,12053,14.65,65.0,222.0,Jun
+FL1208,Turkish Airlines,Dubai,Frankfurt,379,1.11,,142.0,Dec
+FL1209,Cathay Pacific,Doha,Dubai,1798,3.3,72.0,176.0,May
+FL1210,Emirates,Frankfurt,Sydney,7675,9.63,3.0,229.0,Mar
+FL1211,Qatar Airways,Mumbai,Doha,2316,3.53,37.0,191.0,Jan
+FL1212,Emirates,Hong Kong,New York,907,1.69,31.0,172.0,Aug
+FL1213,Air India,Hong Kong,Sydney,3612,4.82,61.0,140.0,Dec
+FL1214,Emirates,Delhi,Sydney,556,1.6,4.0,145.0,Apr
+FL1215,Qatar Airways,Frankfurt,Sydney,1980,3.68,221.0,170.0,Jun
+FL1216,Cathay Pacific,Dubai,Sydney,4168,5.7,21.0,184.0,Dec
+FL1217,Cathay Pacific,Doha,Sydney,8067,9.6,16.0,182.0,Jan
+FL1218,Singapore Airlines,Delhi,Mumbai,1210,1.41,37.0,206.0,Sep
+FL1219,Turkish Airlines,London,Frankfurt,1899,3.21,45.0,165.0,May
+FL1220,Singapore Airlines,Singapore,Tokyo,1344,2.03,0.0,180.0,Feb
+FL1221,Cathay Pacific,Delhi,Singapore,1637,2.01,78.0,169.0,Oct
+FL1222,Emirates,Frankfurt,Singapore,8286,10.09,76.0,213.0,Apr
+FL1223,Qatar Airways,Singapore,Sydney,4024,5.57,21.0,230.0,Jun
+FL1224,Cathay Pacific,Mumbai,London,661,1.4,12.0,132.0,Jan
+FL1225,Lufthansa,Frankfurt,Sydney,2496,3.01,173.0,183.0,Apr
+FL1226,Air India,Mumbai,Frankfurt,4096,6.96,35.0,174.0,May
+FL1227,Emirates,Delhi,Singapore,2039,3.49,17.0,162.0,Jan
+FL1228,Qatar Airways,Dubai,Singapore,8154,11.01,56.0,163.0,Oct
+FL1229,British Airways,Delhi,Frankfurt,3924,5.46,63.0,197.0,May
+FL1230,Emirates,Doha,Singapore,4102,5.22,69.0,214.0,Nov
+FL1231,Lufthansa,Frankfurt,New York,590,0.55,28.0,230.0,Aug
+FL1232,Cathay Pacific,Delhi,Sydney,1962,2.35,13.0,135.0,Jun
+FL1233,Cathay Pacific,Frankfurt,New York,2016,2.39,30.0,211.0,Mar
+FL1234,Qatar Airways,Doha,Frankfurt,632,1.95,83.0,203.0,Jul
+FL1235,Singapore Airlines,Doha,Mumbai,1969,3.07,102.0,190.0,Nov
+FL1236,Qatar Airways,Delhi,London,3674,5.59,95.0,166.0,May
+FL1237,Emirates,Hong Kong,Sydney,11912,14.45,16.0,168.0,Feb
+FL1238,Qatar Airways,Singapore,Mumbai,981,1.79,29.0,207.0,Jan
+FL1239,Air India,Dubai,Tokyo,496,1.32,30.0,183.0,Jul
+FL1240,Qatar Airways,Mumbai,New York,747,0.86,22.0,194.0,Dec
+FL1241,Lufthansa,Singapore,Sydney,895,1.89,48.0,205.0,Jun
+FL1242,Singapore Airlines,Mumbai,Sydney,906,1.5,125.0,134.0,Nov
+FL1243,Turkish Airlines,Dubai,Mumbai,3864,5.09,214.0,239.0,Mar
+FL1244,Singapore Airlines,Hong Kong,Tokyo,7645,10.25,16.0,160.0,Nov
+FL1245,Singapore Airlines,Delhi,Sydney,2238,2.93,36.0,224.0,Sep
+FL1246,Air India,Singapore,London,1795,2.14,237.0,154.0,Jul
+FL1247,Air India,Hong Kong,Dubai,4190,6.09,3.0,157.0,Feb
+FL1248,Qatar Airways,Dubai,Singapore,1975,2.61,169.0,185.0,Dec
+FL1249,Lufthansa,London,Tokyo,3955,4.63,18.0,209.0,Jun
+FL1250,Qatar Airways,Hong Kong,Sydney,2345,3.66,35.0,203.0,Feb
+FL1251,British Airways,Hong Kong,Dubai,467,0.62,19.0,157.0,Aug
+FL1252,Emirates,Hong Kong,Frankfurt,7947,8.65,45.0,142.0,May
+FL1253,Emirates,Dubai,Doha,4119,4.84,14.0,212.0,Jun
+FL1254,Air India,Hong Kong,New York,1168,2.21,29.0,221.0,Nov
+FL1255,British Airways,Mumbai,Frankfurt,807,2.01,14.0,173.0,Oct
+FL1256,British Airways,Frankfurt,Dubai,7806,11.15,39.0,174.0,Dec
+FL1257,Air India,Delhi,Sydney,2041,3.54,55.0,144.0,Mar
+FL1258,Air India,Mumbai,Frankfurt,2313,2.42,40.0,155.0,Jan
+FL1259,Emirates,Dubai,London,4448,5.49,77.0,179.0,Mar
+FL1260,Qatar Airways,Mumbai,Sydney,1247,1.78,4.0,194.0,Nov
+FL1261,British Airways,Frankfurt,London,4134,5.26,34.0,162.0,Dec
+FL1262,Qatar Airways,Hong Kong,Dubai,934,1.96,1.0,175.0,Oct
+FL1263,Singapore Airlines,London,Mumbai,4058,5.16,40.0,204.0,Mar
+FL1264,Singapore Airlines,London,Dubai,1984,2.84,41.0,178.0,Jun
+FL1265,British Airways,London,Singapore,546,1.8,12.0,159.0,May
+FL1266,Emirates,Hong Kong,Mumbai,830,1.92,58.0,237.0,May
+FL1267,Lufthansa,London,Tokyo,4134,5.77,70.0,151.0,Mar
+FL1268,British Airways,Singapore,New York,1858,2.66,53.0,233.0,Jul
+FL1269,British Airways,Hong Kong,Tokyo,1747,2.19,4.0,170.0,Oct
+FL1270,Qatar Airways,Dubai,Mumbai,2224,3.43,13.0,192.0,Sep
+FL1271,Cathay Pacific,Delhi,New York,3999,5.67,47.0,158.0,Oct
+FL1272,Lufthansa,Singapore,Dubai,963,2.46,78.0,226.0,Aug
+FL1273,Emirates,Dubai,London,502,1.2,84.0,147.0,Apr
+FL1274,Turkish Airlines,Hong Kong,Singapore,4009,5.42,3.0,131.0,Jul
+FL1275,Emirates,Mumbai,Hong Kong,607,1.67,74.0,150.0,Feb
+FL1276,Turkish Airlines,Hong Kong,Singapore,3788,4.51,79.0,173.0,Feb
+FL1277,British Airways,Frankfurt,Doha,3890,5.84,173.0,186.0,Aug
+FL1278,Cathay Pacific,Hong Kong,Dubai,1996,2.56,11.0,190.0,Aug
+FL1279,Turkish Airlines,Mumbai,Sydney,1419,3.37,12.0,187.0,Jul
+FL1280,Singapore Airlines,Frankfurt,London,4081,4.35,75.0,142.0,Oct
+FL1281,Cathay Pacific,Doha,Tokyo,597,1.6,37.0,,Apr
+FL1282,Lufthansa,Dubai,Singapore,2323,3.3,15.0,140.0,Jul
+FL1283,Cathay Pacific,Singapore,Mumbai,3716,5.0,14.0,149.0,Dec
+FL1284,Lufthansa,Dubai,Tokyo,978,2.27,6.0,216.0,Feb
+FL1285,Cathay Pacific,London,Mumbai,899,1.51,65.0,165.0,Jun
+FL1286,Qatar Airways,Delhi,Hong Kong,1198,1.81,64.0,152.0,Sep
+FL1287,Cathay Pacific,London,Hong Kong,1238,1.37,1.0,193.0,Nov
+FL1288,Turkish Airlines,Doha,Frankfurt,1050,2.68,5.0,148.0,Oct
+FL1289,British Airways,Dubai,New York,4113,5.4,43.0,203.0,May
+FL1290,Singapore Airlines,Delhi,London,3758,4.81,9.0,186.0,Sep
+FL1291,Emirates,Dubai,Doha,740,0.64,62.0,208.0,Jul
+FL1292,Singapore Airlines,Delhi,Sydney,1512,2.37,4.0,188.0,Jan
+FL1293,Turkish Airlines,Singapore,Frankfurt,1178,2.23,40.0,181.0,Jan
+FL1294,Qatar Airways,Hong Kong,Dubai,537,1.27,62.0,224.0,Jun
+FL1295,Lufthansa,Singapore,Frankfurt,1005,1.74,6.0,165.0,Dec
+FL1296,Emirates,Dubai,Mumbai,695,1.99,5.0,226.0,Nov
+FL1297,Qatar Airways,Mumbai,Doha,3913,5.01,41.0,175.0,Jun
+FL1298,British Airways,London,Frankfurt,1917,2.91,18.0,151.0,Sep
+FL1299,Air India,Frankfurt,Hong Kong,1302,1.66,5.0,231.0,Dec
+FL1300,Air India,Dubai,Hong Kong,2148,3.85,94.0,194.0,Jul
+FL1301,Air India,Singapore,Dubai,853,1.13,15.0,177.0,May
+FL1302,Air India,Dubai,Hong Kong,2171,4.11,56.0,185.0,Mar
+FL1303,Air India,Mumbai,Dubai,7711,10.43,25.0,164.0,Jul
+FL1304,Emirates,Doha,Sydney,12224,14.68,42.0,149.0,Jan
+FL1305,Singapore Airlines,Dubai,New York,563,1.28,44.0,166.0,Sep
+FL1306,Qatar Airways,Dubai,Singapore,1393,2.46,18.0,199.0,May
+FL1307,Cathay Pacific,Hong Kong,Tokyo,343,0.49,16.0,155.0,Feb
+FL1308,British Airways,Mumbai,London,4081,5.57,36.0,186.0,Jan
+FL1309,Emirates,Dubai,Singapore,636,1.12,62.0,250.0,Dec
+FL1310,Turkish Airlines,Singapore,Doha,415,1.81,33.0,206.0,Aug
+FL1311,Qatar Airways,Doha,Mumbai,4000,3.58,38.0,220.0,Jun
+FL1312,Singapore Airlines,Singapore,Dubai,363,0.39,49.0,175.0,May
+FL1313,British Airways,Doha,Mumbai,4161,5.72,229.0,172.0,Nov
+FL1314,Singapore Airlines,London,Doha,1209,1.64,6.0,210.0,May
+FL1315,Qatar Airways,Mumbai,London,1954,2.29,27.0,269.0,Jun
+FL1316,British Airways,London,Frankfurt,1957,2.78,5.0,124.0,Apr
+FL1317,Emirates,London,Frankfurt,695,1.87,29.0,181.0,Jan
+FL1318,Qatar Airways,Hong Kong,Sydney,844,1.32,24.0,134.0,Jul
+FL1319,Air India,Frankfurt,Sydney,1089,2.71,18.0,186.0,Jan
+FL1320,Singapore Airlines,Mumbai,Singapore,4000,4.43,60.0,172.0,Jan
+FL1321,Singapore Airlines,Singapore,Frankfurt,300,1.24,54.0,172.0,Jan
+FL1322,Turkish Airlines,Delhi,London,2083,3.47,57.0,173.0,Oct
+FL1323,Emirates,Delhi,Dubai,4248,5.58,34.0,190.0,Mar
+FL1324,Emirates,London,Sydney,3916,3.59,18.0,174.0,Feb
+FL1325,Turkish Airlines,Hong Kong,New York,444,1.59,39.0,181.0,Sep
+FL1326,Turkish Airlines,Mumbai,New York,1849,2.62,48.0,224.0,Apr
+FL1327,Singapore Airlines,Doha,Hong Kong,963,2.02,32.0,189.0,Dec
+FL1328,Air India,Hong Kong,Doha,2287,1.86,66.0,189.0,Apr
+FL1329,Emirates,Singapore,Sydney,1855,3.0,26.0,176.0,Jan
+FL1330,Emirates,London,Sydney,2105,3.22,83.0,187.0,Nov
+FL1331,Emirates,Hong Kong,Singapore,848,1.09,54.0,175.0,Jan
+FL1332,Lufthansa,Mumbai,Sydney,4221,5.82,57.0,147.0,Jun
+FL1333,British Airways,Singapore,London,1970,3.59,55.0,141.0,Oct
+FL1334,Lufthansa,London,Tokyo,2147,3.52,3.0,164.0,Jun
+FL1335,Air India,Singapore,Sydney,4196,5.65,5.0,222.0,Aug
+FL1336,Qatar Airways,Singapore,Frankfurt,12067,14.89,38.0,133.0,Nov
+FL1337,Turkish Airlines,Dubai,Hong Kong,989,0.96,23.0,145.0,Nov
+FL1338,Qatar Airways,Dubai,Mumbai,1266,2.37,62.0,240.0,May
+FL1339,Qatar Airways,Dubai,Doha,769,1.88,13.0,192.0,Mar
+FL1340,Cathay Pacific,Dubai,New York,705,1.41,64.0,196.0,Sep
+FL1341,Singapore Airlines,Hong Kong,New York,1040,2.11,26.0,165.0,Jun
+FL1342,Emirates,Dubai,London,1758,2.79,4.0,234.0,Feb
+FL1343,Air India,Hong Kong,London,2169,3.35,19.0,271.0,Feb
+FL1344,Singapore Airlines,Frankfurt,New York,8351,11.27,34.0,175.0,Jan
+FL1345,Lufthansa,Doha,Frankfurt,7773,10.02,45.0,155.0,Sep
+FL1346,Turkish Airlines,Doha,Mumbai,8057,10.02,67.0,176.0,Apr
+FL1347,Qatar Airways,Singapore,Frankfurt,1145,2.04,39.0,124.0,Jul
+FL1348,Emirates,Mumbai,Tokyo,746,-0.14,3.0,165.0,Aug
+FL1349,Emirates,London,Tokyo,3924,5.32,55.0,168.0,Jul
+FL1350,Air India,London,Frankfurt,3786,5.17,80.0,176.0,Aug
+FL1351,Lufthansa,Hong Kong,Frankfurt,122,0.41,,110.0,Feb
+FL1352,Lufthansa,Hong Kong,London,8078,8.85,8.0,205.0,Feb
+FL1353,Singapore Airlines,Delhi,Dubai,4190,5.21,48.0,152.0,Sep
+FL1354,Singapore Airlines,Hong Kong,London,4345,5.66,63.0,181.0,Dec
+FL1355,Singapore Airlines,Delhi,Dubai,456,1.17,18.0,215.0,Jun
+FL1356,Lufthansa,Frankfurt,Singapore,2249,2.81,7.0,202.0,May
+FL1357,Emirates,Delhi,Doha,1495,3.62,79.0,195.0,Oct
+FL1358,British Airways,Doha,Tokyo,3971,4.46,8.0,172.0,Feb
+FL1359,Turkish Airlines,London,Singapore,1058,1.63,69.0,116.0,Jul
+FL1360,Singapore Airlines,Mumbai,London,3965,5.53,,235.0,May
+FL1361,Air India,Delhi,Singapore,924,2.8,2.0,189.0,Jan
+FL1362,Cathay Pacific,Delhi,Dubai,12129,15.22,5.0,146.0,Sep
+FL1363,Lufthansa,Hong Kong,London,2382,3.82,31.0,137.0,Aug
+FL1364,Turkish Airlines,Frankfurt,Dubai,806,1.53,203.0,143.0,Aug
+FL1365,Turkish Airlines,Doha,London,3878,4.51,75.0,229.0,Jun
+FL1366,Emirates,Dubai,Tokyo,12175,15.71,4.0,173.0,Jan
+FL1367,Air India,Hong Kong,Singapore,1722,2.4,0.0,160.0,Aug
+FL1368,Qatar Airways,Singapore,Doha,7737,10.11,2.0,153.0,Nov
+FL1369,Air India,London,Sydney,810,2.5,57.0,172.0,Jul
+FL1370,Emirates,Hong Kong,Frankfurt,834,1.22,25.0,198.0,Apr
+FL1371,Air India,Frankfurt,London,563,1.24,36.0,160.0,Aug
+FL1372,Air India,Singapore,Dubai,8252,9.7,41.0,185.0,Jun
+FL1373,Singapore Airlines,Hong Kong,Sydney,2132,3.06,12.0,170.0,Oct
+FL1374,Singapore Airlines,London,Mumbai,529,0.71,36.0,242.0,Oct
+FL1375,British Airways,Hong Kong,Dubai,1860,3.14,20.0,165.0,May
+FL1376,Lufthansa,Delhi,Doha,2216,2.82,16.0,219.0,Aug
+FL1377,Emirates,Delhi,London,2056,2.74,47.0,172.0,Aug
+FL1378,Cathay Pacific,Frankfurt,London,893,1.69,93.0,137.0,Oct
+FL1379,Qatar Airways,Frankfurt,New York,12344,15.32,14.0,158.0,Mar
+FL1380,British Airways,London,Sydney,642,0.03,66.0,169.0,Jan
+FL1381,Cathay Pacific,Mumbai,London,2041,3.89,,188.0,Apr
+FL1382,Singapore Airlines,Hong Kong,Tokyo,1697,2.69,90.0,180.0,Feb
+FL1383,Cathay Pacific,Hong Kong,Sydney,770,0.82,100.0,162.0,Jul
+FL1384,British Airways,Dubai,Frankfurt,4240,5.57,58.0,146.0,Oct
+FL1385,Cathay Pacific,Hong Kong,Doha,636,1.7,16.0,192.0,May
+FL1386,Cathay Pacific,Hong Kong,Dubai,1937,2.2,13.0,245.0,Sep
+FL1387,Lufthansa,London,New York,241,1.13,38.0,123.0,Dec
+FL1388,Emirates,Hong Kong,Doha,4188,6.09,63.0,163.0,Mar
+FL1389,Lufthansa,Mumbai,Hong Kong,1098,1.58,,202.0,Nov
+FL1390,Qatar Airways,Dubai,New York,7861,10.38,52.0,148.0,Apr
+FL1391,Turkish Airlines,Mumbai,Hong Kong,796,2.0,10.0,203.0,Aug
+FL1392,Air India,Singapore,London,773,0.89,37.0,205.0,Oct
+FL1393,Lufthansa,Doha,Mumbai,4387,5.57,38.0,188.0,May
+FL1394,British Airways,Doha,Tokyo,3791,3.92,16.0,177.0,Mar
+FL1395,British Airways,Singapore,Dubai,799,0.99,38.0,164.0,Sep
+FL1396,Emirates,Hong Kong,Tokyo,525,0.89,287.0,182.0,Oct
+FL1397,Qatar Airways,London,Frankfurt,407,0.36,21.0,228.0,May
+FL1398,British Airways,Dubai,Tokyo,2307,3.88,142.0,180.0,Aug
+FL1399,Cathay Pacific,London,Mumbai,4132,4.93,43.0,168.0,Oct
+FL1400,Emirates,Mumbai,Sydney,1180,2.9,84.0,207.0,Apr
+FL1401,Emirates,Delhi,Hong Kong,4123,4.56,12.0,201.0,Jun
+FL1402,Emirates,Mumbai,Doha,12073,13.96,77.0,172.0,Sep
+FL1403,Emirates,Doha,Frankfurt,2288,1.87,1.0,153.0,Feb
+FL1404,Air India,Doha,Mumbai,2002,4.58,46.0,211.0,Dec
+FL1405,Emirates,Frankfurt,Tokyo,12176,15.25,54.0,165.0,Jun
+FL1406,Emirates,Hong Kong,Mumbai,4242,6.53,66.0,142.0,Jul
+FL1407,Emirates,London,Doha,1597,2.37,31.0,203.0,Nov
+FL1408,Air India,London,Sydney,1234,2.03,23.0,,Jun
+FL1409,Cathay Pacific,London,Dubai,3912,3.66,11.0,174.0,Apr
+FL1410,Lufthansa,Delhi,Hong Kong,1975,1.62,30.0,211.0,Jan
+FL1411,Lufthansa,Dubai,Mumbai,2220,3.75,41.0,190.0,Jun
+FL1412,Air India,Dubai,Doha,1417,1.56,5.0,192.0,Oct
+FL1413,Singapore Airlines,Dubai,Hong Kong,1184,1.44,60.0,193.0,Jul
+FL1414,Emirates,Mumbai,Hong Kong,3999,4.85,23.0,205.0,Oct
+FL1415,Emirates,Dubai,Singapore,1860,3.39,21.0,200.0,Sep
+FL1416,Turkish Airlines,Singapore,Dubai,1019,1.91,28.0,194.0,Dec
+FL1417,Turkish Airlines,London,Frankfurt,634,1.81,14.0,220.0,Mar
+FL1418,Lufthansa,Delhi,Sydney,1769,1.57,51.0,139.0,Jun
+FL1419,Lufthansa,Frankfurt,Doha,8080,10.08,16.0,144.0,Feb
+FL1420,Qatar Airways,Doha,London,276,0.61,13.0,200.0,Jan
+FL1421,Air India,Mumbai,Doha,434,0.7,30.0,124.0,Sep
+FL1422,Qatar Airways,Doha,Sydney,1394,1.31,40.0,224.0,Jun
+FL1423,Singapore Airlines,Doha,Tokyo,4039,5.19,37.0,104.0,May
+FL1424,Air India,Mumbai,London,605,1.98,68.0,169.0,Nov
+FL1425,Emirates,London,New York,1889,2.63,53.0,186.0,May
+FL1426,Turkish Airlines,Doha,Hong Kong,1871,2.21,10.0,180.0,Jun
+FL1427,Singapore Airlines,London,Doha,612,0.99,47.0,144.0,Oct
+FL1428,Emirates,Hong Kong,Mumbai,2028,3.84,47.0,145.0,Nov
+FL1429,Emirates,Dubai,Hong Kong,892,1.47,31.0,105.0,Aug
+FL1430,Emirates,Mumbai,Tokyo,2211,4.75,0.0,170.0,Jul
+FL1431,Air India,Delhi,Dubai,1917,2.83,,173.0,Jan
+FL1432,British Airways,Frankfurt,Doha,1031,1.49,58.0,143.0,Dec
+FL1433,Lufthansa,Dubai,Doha,2022,3.18,16.0,214.0,May
+FL1434,Air India,Frankfurt,New York,4102,6.49,52.0,178.0,Feb
+FL1435,Lufthansa,London,Sydney,12100,14.53,0.0,197.0,Mar
+FL1436,British Airways,Frankfurt,Singapore,4244,4.97,88.0,127.0,Nov
+FL1437,Air India,Frankfurt,London,12061,15.16,98.0,166.0,Dec
+FL1438,Turkish Airlines,Hong Kong,Sydney,883,0.83,12.0,242.0,Nov
+FL1439,Qatar Airways,London,Mumbai,2419,4.3,73.0,155.0,Feb
+FL1440,Air India,Dubai,Doha,3740,4.68,23.0,181.0,Apr
+FL1441,Emirates,Singapore,London,3888,4.49,53.0,174.0,Jun
+FL1442,Air India,Frankfurt,New York,7977,9.11,29.0,157.0,Aug
+FL1443,Singapore Airlines,Frankfurt,London,1187,2.01,70.0,191.0,Jun
+FL1444,Turkish Airlines,Delhi,Hong Kong,833,1.1,12.0,148.0,Jun
+FL1445,Lufthansa,Frankfurt,Doha,202,0.79,8.0,133.0,Apr
+FL1446,Lufthansa,Delhi,Doha,827,0.75,90.0,194.0,Feb
+FL1447,Cathay Pacific,Singapore,Tokyo,11805,14.99,33.0,173.0,Mar
+FL1448,Turkish Airlines,Mumbai,Tokyo,1773,3.04,51.0,203.0,Aug
+FL1449,Turkish Airlines,London,Singapore,3959,4.71,54.0,171.0,Feb
+FL1450,Qatar Airways,London,New York,12385,14.44,12.0,221.0,Nov
+FL1451,Lufthansa,Hong Kong,Mumbai,691,0.93,43.0,160.0,Apr
+FL1452,British Airways,Doha,Frankfurt,4080,4.75,12.0,181.0,Jun
+FL1453,Air India,Hong Kong,New York,1051,1.86,51.0,167.0,Feb
+FL1454,Emirates,Frankfurt,Singapore,414,1.52,26.0,167.0,Mar
+FL1455,Qatar Airways,Doha,Sydney,997,1.59,29.0,162.0,Nov
+FL1456,Cathay Pacific,Doha,Dubai,8080,9.57,53.0,214.0,Nov
+FL1457,Lufthansa,Singapore,Frankfurt,4238,5.44,24.0,168.0,May
+FL1458,Lufthansa,London,Tokyo,1954,1.64,10.0,108.0,Jan
+FL1459,Qatar Airways,Doha,Frankfurt,1784,1.88,11.0,162.0,Jul
+FL1460,Emirates,Dubai,Doha,512,1.31,27.0,129.0,Feb
+FL1461,Qatar Airways,Singapore,Frankfurt,1772,2.6,28.0,163.0,Apr
+FL1462,Qatar Airways,Singapore,Dubai,1099,2.43,27.0,110.0,Feb
+FL1463,Turkish Airlines,London,New York,4171,5.13,64.0,121.0,Oct
+FL1464,Emirates,Delhi,Tokyo,2165,2.71,53.0,207.0,Jul
+FL1465,Turkish Airlines,Delhi,London,64,0.68,77.0,135.0,Sep
+FL1466,British Airways,Doha,Dubai,652,0.78,51.0,137.0,Jun
+FL1467,Qatar Airways,Singapore,Frankfurt,4062,5.54,16.0,181.0,Apr
+FL1468,Turkish Airlines,Hong Kong,New York,11837,14.92,29.0,180.0,Nov
+FL1469,Emirates,Mumbai,Doha,215,0.44,1.0,210.0,Jun
+FL1470,Turkish Airlines,Frankfurt,London,232,0.87,7.0,176.0,Jun
+FL1471,Turkish Airlines,Frankfurt,Sydney,969,1.44,21.0,144.0,Aug
+FL1472,Emirates,Hong Kong,Frankfurt,597,0.92,12.0,182.0,Nov
+FL1473,British Airways,Hong Kong,Dubai,813,1.5,5.0,153.0,Apr
+FL1474,British Airways,Hong Kong,Frankfurt,1813,3.0,70.0,173.0,Sep
+FL1475,Lufthansa,Frankfurt,Mumbai,1873,3.1,7.0,155.0,Jan
+FL1476,Air India,Singapore,Frankfurt,920,1.74,18.0,185.0,Oct
+FL1477,British Airways,Dubai,Frankfurt,2310,1.73,48.0,,Nov
+FL1478,Air India,Delhi,Tokyo,1805,2.38,69.0,,Jan
+FL1479,Qatar Airways,Dubai,Hong Kong,2027,3.3,84.0,184.0,Nov
+FL1480,Cathay Pacific,Mumbai,Tokyo,1736,2.31,8.0,175.0,Nov
+FL1481,Air India,Singapore,Mumbai,892,1.39,22.0,178.0,Jan
+FL1482,Air India,Mumbai,Singapore,3932,4.19,3.0,173.0,Oct
+FL1483,Emirates,Singapore,New York,1000,1.57,86.0,232.0,Nov
+FL1484,Singapore Airlines,Singapore,Frankfurt,3971,5.64,31.0,176.0,May
+FL1485,Emirates,Delhi,Hong Kong,1879,1.66,64.0,151.0,Oct
+FL1486,Qatar Airways,Doha,Tokyo,8278,10.67,37.0,191.0,Jan
+FL1487,Air India,Frankfurt,Hong Kong,2451,2.98,104.0,172.0,Oct
+FL1488,Emirates,London,Hong Kong,331,0.74,74.0,201.0,Dec
+FL1489,Singapore Airlines,Doha,Hong Kong,1797,3.12,21.0,175.0,Apr
+FL1490,Air India,Mumbai,Doha,786,0.47,36.0,160.0,Mar
+FL1491,Singapore Airlines,Hong Kong,New York,7655,9.06,21.0,202.0,Apr
+FL1492,Air India,Doha,Tokyo,3670,5.72,66.0,177.0,Nov
+FL1493,Cathay Pacific,Singapore,Frankfurt,3944,4.37,40.0,154.0,Mar
+FL1494,Emirates,Delhi,Hong Kong,626,0.11,36.0,206.0,Jul
+FL1495,British Airways,Doha,Dubai,1878,2.93,32.0,123.0,Apr
+FL1496,Emirates,Mumbai,Hong Kong,4036,5.78,13.0,,Nov
+FL1497,Lufthansa,London,Doha,1862,2.44,52.0,197.0,Apr
+FL1498,Air India,Doha,Dubai,3929,5.3,40.0,155.0,Jun
+FL1499,Air India,Doha,Dubai,1328,2.28,14.0,179.0,Aug
+FL1500,Emirates,Delhi,Frankfurt,1847,2.6,8.0,161.0,Apr
+FL1501,Qatar Airways,Mumbai,Hong Kong,1911,3.54,56.0,143.0,Jul
+FL1502,Qatar Airways,Singapore,New York,896,1.5,106.0,137.0,Aug
+FL1503,Lufthansa,Frankfurt,Mumbai,819,1.94,54.0,137.0,Mar
+FL1504,Emirates,Dubai,London,309,0.74,27.0,141.0,Jun
+FL1505,Emirates,Singapore,Sydney,8140,11.77,15.0,191.0,Feb
+FL1506,Air India,London,Hong Kong,7945,9.79,50.0,198.0,May
+FL1507,Emirates,Doha,Mumbai,983,2.38,18.0,230.0,Apr
+FL1508,British Airways,Delhi,Tokyo,910,1.64,5.0,119.0,Nov
+FL1509,Cathay Pacific,Singapore,Frankfurt,12079,14.97,82.0,153.0,May
+FL1510,Turkish Airlines,Frankfurt,Singapore,374,-0.8,97.0,147.0,Sep
+FL1511,British Airways,Hong Kong,Sydney,1129,2.31,13.0,161.0,Dec
+FL1512,Turkish Airlines,London,New York,298,-0.17,46.0,140.0,May
+FL1513,Emirates,Dubai,Doha,882,2.39,23.0,243.0,Oct
+FL1514,Turkish Airlines,Doha,Mumbai,1291,1.32,28.0,211.0,Oct
+FL1515,Lufthansa,Frankfurt,Dubai,627,0.26,24.0,177.0,Aug
+FL1516,Qatar Airways,Dubai,New York,7565,9.09,91.0,188.0,Dec
+FL1517,Singapore Airlines,Dubai,London,487,1.75,23.0,157.0,Dec
+FL1518,Emirates,London,Dubai,1627,2.48,65.0,177.0,Feb
+FL1519,Emirates,Doha,Tokyo,4228,5.21,19.0,173.0,Jul
+FL1520,Cathay Pacific,Mumbai,Hong Kong,4055,4.97,14.0,162.0,May
+FL1521,Air India,Frankfurt,Tokyo,1916,2.72,35.0,187.0,Jan
+FL1522,Turkish Airlines,Doha,Hong Kong,2012,2.92,47.0,179.0,Jul
+FL1523,Air India,Frankfurt,Dubai,7960,8.84,32.0,176.0,Jan
+FL1524,Turkish Airlines,Dubai,Hong Kong,2098,1.26,14.0,146.0,May
+FL1525,Singapore Airlines,Hong Kong,Frankfurt,839,0.73,40.0,216.0,Aug
+FL1526,Air India,London,Hong Kong,11935,14.56,6.0,130.0,Jan
+FL1527,Emirates,Mumbai,Dubai,1521,2.8,19.0,215.0,Sep
+FL1528,Emirates,Hong Kong,Mumbai,2257,2.79,4.0,146.0,Dec
+FL1529,Emirates,Doha,Singapore,1288,2.06,70.0,150.0,Jan
+FL1530,Emirates,Dubai,Frankfurt,2098,2.93,63.0,186.0,Feb
+FL1531,Cathay Pacific,Frankfurt,New York,981,1.12,59.0,171.0,Mar
+FL1532,Turkish Airlines,Singapore,Tokyo,4144,5.18,6.0,169.0,Apr
+FL1533,Emirates,London,Tokyo,4082,4.94,23.0,227.0,Dec
+FL1534,Turkish Airlines,Doha,Frankfurt,4151,6.3,,161.0,Jun
+FL1535,Turkish Airlines,Dubai,New York,3703,4.73,68.0,134.0,Apr
+FL1536,Air India,Hong Kong,London,1159,2.42,20.0,172.0,Jun
+FL1537,Turkish Airlines,Dubai,Sydney,3772,4.4,81.0,180.0,Nov
+FL1538,Lufthansa,Doha,Singapore,860,1.94,28.0,174.0,Nov
+FL1539,Cathay Pacific,Dubai,Hong Kong,12228,16.39,,152.0,Mar
+FL1540,Singapore Airlines,Singapore,Hong Kong,2034,3.47,32.0,248.0,Nov
+FL1541,Qatar Airways,Singapore,New York,8069,9.48,,160.0,Jul
+FL1542,Turkish Airlines,Dubai,Frankfurt,629,1.59,3.0,188.0,Aug
+FL1543,Singapore Airlines,Doha,London,1894,2.75,6.0,186.0,Oct
+FL1544,Emirates,Dubai,New York,1038,1.19,143.0,136.0,Nov
+FL1545,Turkish Airlines,Doha,Mumbai,654,2.05,59.0,,Jul
+FL1546,Emirates,Singapore,Dubai,1092,-0.04,48.0,183.0,Oct
+FL1547,Qatar Airways,Doha,Sydney,4331,6.26,1.0,138.0,Feb
+FL1548,Air India,Dubai,New York,8592,11.25,53.0,157.0,Apr
+FL1549,Air India,Dubai,New York,3925,6.23,15.0,160.0,Oct
+FL1550,Emirates,Doha,Dubai,8127,9.91,42.0,201.0,Dec
+FL1551,Air India,Singapore,London,585,0.76,64.0,179.0,Oct
+FL1552,Emirates,Dubai,Doha,8062,9.04,11.0,215.0,Sep
+FL1553,Air India,Mumbai,Hong Kong,1901,2.44,68.0,188.0,Jun
+FL1554,Emirates,Singapore,London,1987,3.13,48.0,164.0,May
+FL1555,Cathay Pacific,Mumbai,Tokyo,780,2.07,45.0,220.0,Oct
+FL1556,Emirates,Frankfurt,Sydney,2217,2.69,28.0,163.0,Jun
+FL1557,British Airways,London,Singapore,721,1.98,27.0,188.0,Nov
+FL1558,Emirates,Hong Kong,London,365,0.55,12.0,205.0,Sep
+FL1559,Qatar Airways,Delhi,Hong Kong,566,0.45,18.0,139.0,Nov
+FL1560,Qatar Airways,Doha,Frankfurt,8097,9.27,29.0,135.0,Dec
+FL1561,Singapore Airlines,Doha,Singapore,394,1.58,41.0,260.0,May
+FL1562,Emirates,Frankfurt,Singapore,1902,3.38,39.0,242.0,Dec
+FL1563,Lufthansa,London,Dubai,1084,0.11,10.0,147.0,Feb
+FL1564,British Airways,Frankfurt,London,11781,14.84,12.0,184.0,May
+FL1565,Cathay Pacific,Doha,Frankfurt,1027,1.24,15.0,152.0,May
+FL1566,Cathay Pacific,Delhi,London,974,1.5,29.0,201.0,Jun
+FL1567,British Airways,Singapore,Tokyo,2055,2.73,47.0,143.0,Oct
+FL1568,Air India,Singapore,Hong Kong,8158,9.76,54.0,143.0,May
+FL1569,Air India,Mumbai,Dubai,11898,14.39,26.0,231.0,Mar
+FL1570,Emirates,Singapore,Doha,1005,1.74,27.0,171.0,Jul
+FL1571,Air India,Mumbai,Dubai,541,0.55,19.0,203.0,Oct
+FL1572,Air India,Mumbai,Singapore,1272,1.17,12.0,161.0,Mar
+FL1573,Singapore Airlines,Frankfurt,Singapore,2084,3.74,11.0,208.0,Jul
+FL1574,Turkish Airlines,Mumbai,Tokyo,353,0.51,15.0,214.0,Sep
+FL1575,Turkish Airlines,Dubai,Tokyo,3754,5.69,26.0,195.0,Mar
+FL1576,Singapore Airlines,Mumbai,Frankfurt,3768,4.68,11.0,120.0,Jan
+FL1577,Qatar Airways,Frankfurt,London,2023,2.73,22.0,237.0,Jan
+FL1578,Singapore Airlines,Delhi,Dubai,4349,5.38,10.0,259.0,Jul
+FL1579,Emirates,Mumbai,Dubai,3784,3.15,27.0,197.0,Jul
+FL1580,Emirates,Delhi,Mumbai,1861,3.1,7.0,145.0,Mar
+FL1581,Turkish Airlines,Dubai,Sydney,630,0.26,39.0,148.0,Apr
+FL1582,British Airways,Dubai,New York,410,0.99,35.0,166.0,Nov
+FL1583,British Airways,Frankfurt,Sydney,1959,3.19,32.0,161.0,Aug
+FL1584,Air India,Frankfurt,Sydney,2062,2.39,30.0,204.0,Jan
+FL1585,Qatar Airways,Mumbai,Dubai,2241,3.8,25.0,160.0,Feb
+FL1586,Emirates,Frankfurt,Mumbai,1025,1.0,287.0,209.0,Nov
+FL1587,Emirates,Mumbai,Singapore,2039,3.21,61.0,243.0,Jun
+FL1588,Lufthansa,Delhi,New York,3870,4.41,26.0,219.0,Mar
+FL1589,Lufthansa,Delhi,Doha,11841,14.45,34.0,201.0,Mar
+FL1590,Lufthansa,Doha,Mumbai,1889,2.95,99.0,240.0,Dec
+FL1591,Emirates,Mumbai,Frankfurt,12022,14.75,15.0,155.0,Jul
+FL1592,Air India,Singapore,New York,3945,4.85,64.0,157.0,Feb
+FL1593,Cathay Pacific,Mumbai,Frankfurt,2099,2.46,3.0,187.0,Sep
+FL1594,Emirates,London,Doha,1090,0.47,73.0,191.0,Feb
+FL1595,Singapore Airlines,Frankfurt,London,3661,4.22,130.0,170.0,Mar
+FL1596,Lufthansa,Mumbai,Tokyo,2043,2.72,11.0,142.0,Jul
+FL1597,Qatar Airways,Mumbai,Singapore,707,0.61,28.0,152.0,Jun
+FL1598,Qatar Airways,Doha,New York,265,1.25,53.0,177.0,May
+FL1599,Emirates,Mumbai,Hong Kong,3806,5.31,8.0,217.0,Oct
